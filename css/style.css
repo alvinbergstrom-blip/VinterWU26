@@ -17,30 +17,54 @@ body{
 }
 header{
     grid-area: header;
-   background:color(from #D5C4A1 srgb r g b)
+   background:color(from #D5C4A1 srgb r g b);
 }
 
 nav{
     grid-area: nav;
-    background:color(from #D5C4A1 srgb r g b)
+    background:color(from #D5C4A1 srgb r g b);
+    text-align: center;
+
+    
 }
 
 section{
     grid-area: section;
-    background:color(from #D5C4A1 srgb r g b)
+    background:color(from #D5C4A1 srgb r g b);
+   
 }
 
 footer{
     grid-area: footer;
-    background:color(from #000000 srgb r g b)
+    background:color(from #D5C4A1 srgb r g b)
 }
 
-#links{
-    background-color: black;
+#länk{
+display:flex;
+flex-direction: column;
+
 }
 
 
 #logo{
     grid-area: logo;
     height: 150px;
+}
+
+#noodle{
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+    transition: transform 1s ease;
+}
+#tittle{
+    text-align:center;
+    font-size: 50px;
+}
+
+
+
+{ 
+transform: scale(1.1) ;
+object-fit: cover;
 }
