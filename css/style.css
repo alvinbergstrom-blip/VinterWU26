@@ -1,4 +1,6 @@
 /* Här skrivs all din CSS */
+
+
 #wrapper{
     display: grid;
     height:100vh;
@@ -14,6 +16,7 @@
 }
 body{
     background: #A33B2B;
+    
 }
 header{
     grid-area: header;
@@ -24,24 +27,34 @@ nav{
     grid-area: nav;
     background:color(from #D5C4A1 srgb r g b);
     text-align: center;
-
+    display: flex;
+    flex-direction: column;
+    justify-content:space-around;
     
 }
 
 section{
     grid-area: section;
     background:color(from #D5C4A1 srgb r g b);
-   
-}
+    background-size: cover;
+    background-image: url(../img/instand\ noodles.jpeg);
+    width: 100%;
+    }
 
 footer{
     grid-area: footer;
-    background:color(from #D5C4A1 srgb r g b)
+    background:color(from #D5C4A1 srgb r g b);
+    background-image: url(../img/noodles.png);
+    background-size: cover;
+    border: color(from #D5C4A1 srgb r g b) solid;
+    border-width: 8px;
+    
 }
 
-#länk{
-display:flex;
-flex-direction: column;
+.länk{
+
+
+
 
 }
 
@@ -51,20 +64,33 @@ flex-direction: column;
     height: 150px;
 }
 
-#noodle{
-    width: 100%;
-    height: 100%;
-    object-fit:cover;
-    transition: transform 1s ease;
-}
+
+
 #tittle{
     text-align:center;
     font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+/* .noodle{
+    
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+     ;
+    
+    } */
+
+
+section:hover{
+transform: scale(1.01) ;
+overflow: hidden;
+size: 200px;
+width: 100%;
+transition-duration:400ms;
+
 }
 
-
-
-{ 
-transform: scale(1.1) ;
-object-fit: cover;
+nav:hover{
+    transform:scale(1.02);
+    transition-duration: 500ms;
 }
