@@ -1,76 +1,74 @@
 /* Här skrivs all din CSS */
 
 
-#wrapper{
+#wrapper {
     display: grid;
-    height:100vh;
+    height: 100vh;
     grid-template-columns: 10% 60% 30%;
     grid-template-rows: 10% 60% 10%;
     row-gap: 10px;
     column-gap: 10px;
     grid-template-areas:
-    'header header header'
-    'nav section section'
-    'nav section section'
-    'logo footer footer';
-}
-body{
-    background: #A33B2B;
-    
-}
-header{
-    grid-area: header;
-   background:color(from #D5C4A1 srgb r g b);
+        'header header header'
+        'nav section section'
+        'nav section section'
+        'logo footer footer';
 }
 
-nav{
+body {
+    background: #A33B2B;
+
+}
+
+header {
+    grid-area: header;
+    background: color(from #D5C4A1 srgb r g b);
+}
+
+nav {
     grid-area: nav;
-    background:color(from #D5C4A1 srgb r g b);
+    background: color(from #D5C4A1 srgb r g b);
     text-align: center;
     display: flex;
     flex-direction: column;
-    justify-content:space-around;
-    
+    justify-content: space-around;
+
 }
 
-section{
+section {
     grid-area: section;
-    background:color(from #D5C4A1 srgb r g b);
+    background: color(from #D5C4A1 srgb r g b);
     background-size: cover;
     background-image: url(../img/instand\ noodles.jpeg);
     width: 100%;
-    }
+}
 
-footer{
+footer {
     grid-area: footer;
-    background:color(from #D5C4A1 srgb r g b);
+    background: color(from #D5C4A1 srgb r g b);
     background-image: url(../img/noodles.png);
     background-size: cover;
     border: color(from #D5C4A1 srgb r g b) solid;
     border-width: 8px;
-    
-}
-
-.länk{
-
-
-
 
 }
 
+.länk {}
 
-#logo{
+
+#logo {
     grid-area: logo;
     height: 150px;
 }
 
 
 
-#tittle{
-    text-align:center;
+#tittle {
+    text-align: center;
     font-size: 50px;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
+
 /* .noodle{
     
     width: 100%;
@@ -81,16 +79,107 @@ footer{
     } */
 
 
-section:hover{
-transform: scale(1.01) ;
-overflow: hidden;
-size: 200px;
-width: 100%;
-transition-duration:400ms;
+/*section:hover {
+    transform: scale(1.01);
+    overflow: hidden;
+    size: 200px;
+    width: 100%;
+    transition-duration: 400ms;*/
+
+
+
+nav:hover {
+    transform: scale(1.02);
+    transition-duration: 500ms;
+}
+
+
+
+
+
+
+
+
+
+
+#wrapper2 {
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 10% 60% 30%;
+    grid-template-rows: 10% 60% 10%;
+    row-gap: 10px;
+    column-gap: 10px;
+    grid-template-areas:
+        'header header header header'
+        'nav section1 section1 section1'
+        'nav section1 section1 section1'
+        'logo section1 section1 section1';
+}
+
+body {
+    background: #A33B2B;
 
 }
 
-nav:hover{
-    transform:scale(1.02);
-    transition-duration: 500ms;
+
+
+section {
+    display: flex;
+    grid-area: section1;
+    background: color(from #D5C4A1 srgb r g b);
+
+
+
+}
+
+nav {
+    grid-area: nav;
+    background: color(from #D5C4A1 srgb r g b);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+  
+   
+}
+
+.card{
+    background:white;
+    width: 270px;
+    margin: 70px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.card-image{
+    height: 300px;
+   
+    margin-bottom: 15px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
+    
+    
+}
+
+.noodle-2{
+    background-image: url(/img/mild\ noodles.jpeg);
+}
+.noodle-1{
+    background-image: url(/img/spicy\ noodles.png)
+}
+
+
+.card a{
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 20px 50px;
 }
