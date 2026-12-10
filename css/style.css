@@ -4,8 +4,9 @@
 #wrapper {
     display: grid;
     height: 100vh;
+     width: 185vh;
     grid-template-columns: 10% 60% 30%;
-    grid-template-rows: 10% 70% 20% ;
+    grid-template-rows: 10% 80% 20% ;
     row-gap: 10px;
     column-gap: 10px;
     grid-template-areas:
@@ -15,13 +16,15 @@
 }
 
 body {
-    background: #A33B2B;
+    background-color: rgba(255, 91, 46),;
 
 }
 
 header {
     grid-area: header;
     background: color(from #D5C4A1 srgb r g b);
+    display: flex;
+    justify-content:center;
 }
 
 nav {
@@ -30,15 +33,19 @@ nav {
     text-align: left;
     display: flex;
     flex-direction: column;
-    justify-content:flex-start;
+    justify-content:space-around;
     border:black solid;
     border-width: 3px;
+
 
 }
 
 nav:hover {
     transform: scale(1.01);
     transition-duration: 500ms;
+    
+  
+    
     
 }
 
@@ -53,6 +60,7 @@ nav:hover {
     box-shadow: 0 0 1rem rgb(4, 2, 2);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     font-size: 23px;
+   
 }
 
 
@@ -60,7 +68,7 @@ nav:hover {
     transform: scale(1.);
     transition: all 180ms ease;
     padding: 30px 0px;
-
+    opacity: 100%;
     margin: 20px 0px;
 
 }
@@ -68,8 +76,9 @@ nav:hover {
 section#page {
     grid-area: section;
     background: color(from #D5C4A1 srgb r g b);
-    background-image: url(../img/start.jpg);
-    background-size: cover;
+    background-image: url(../img/bomb.jpg);
+    background-size:cover;
+    background-position:bottom;
    
 }
 
@@ -81,7 +90,6 @@ footer {
 
 }
 
-.länk {}
 
 
 #logo {
@@ -129,6 +137,7 @@ footer {
 #wrapper2 {
     display: grid;
     height: 100vh;
+    width: 185vh;
     grid-template-columns: 10% 60% 20% 10%;
     grid-template-rows: 10% 60% 10% 20%;
     row-gap: 10px;
@@ -141,7 +150,7 @@ footer {
 }
 
 body {
-    background: #A33B2B;
+    background-image: url(/img/red\ dust.jpg);
 
 }
 
@@ -150,22 +159,23 @@ body {
 section {
     display: flex;
     grid-area: section1;
-    background: color(from #D5C4A1 srgb r g b);
+   /* background: color(from #D5C4A1 srgb r g b);*/
   
 
 
 
 }
 
-nav {
+/*nav {
     grid-area: nav;
     background: color(from #D5C4A1 srgb r g b);
     text-align: center;
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-
+    height: 40px;
 }
+*/
 
 .container {
     display: flex;
@@ -175,9 +185,11 @@ nav {
 }
 
 .card {
-    background: white;
+   background-color: #D5C4A1;
+    border: #D5C4A1 solid;
+    border-width: 5px;
     width: 370px;
-    margin: 30px;
+    margin: 1px;
     border-radius: 5px;
     text-align: center;
     transition: all 180ms ease;
@@ -202,6 +214,10 @@ nav {
     background-image: url(/img/deals.jpeg);
 }
 
+.noodle-4 {
+    background-image: url(/img/vegetarian\ noodles.jpeg);
+}
+
 
 .card a {
     background-color: black;
@@ -209,7 +225,8 @@ nav {
     padding: 15px 20px;
     display: block;
     text-align: center;
-    margin: 20px 50px;
+    margin: 20px 20px;
+  
    
 }
 
@@ -217,14 +234,25 @@ nav {
 .card-1:hover{
 box-shadow: 0 0 3rem rgba(242, 3, 3, 0.85);
 transform: scale(1.02);
+margin: 0px 26px;
 }
+
+
 
 .card-2:hover{
 box-shadow: 0 0 3rem rgba(43, 3, 242, 0.85);
 transform: scale(1.02);
+margin: 0px 26px;
 }
 
 .card-3:hover{
 box-shadow: 0 0 4rem rgba(242, 182, 3, 2.85);
 transform: scale(1.02);
+margin: 0px 26px;
+}
+
+.card-4:hover{
+    box-shadow: 0 0 4rem rgb(106, 255, 0);
+    transform: scale(1.02);
+    margin: 0px 26px;
 }
