@@ -60,6 +60,7 @@ nav:hover {
     box-shadow: 0 0 1rem rgb(4, 2, 2);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     font-size: 23px;
+    text-decoration: none;
    
 }
 
@@ -85,9 +86,8 @@ section#page {
 footer {
     grid-area: footer;
     background: color(from #D5C4A1 srgb r g b);
-     border: black solid;
+    border: black solid;
     border-width: 3px;
-
 }
 
 
@@ -138,7 +138,7 @@ footer {
     display: grid;
     height: 100vh;
     width: 185vh;
-    grid-template-columns: 10% 60% 20% 10%;
+    grid-template-columns: 10% 70% 10% 10%;
     grid-template-rows: 10% 60% 10% 20%;
     row-gap: 10px;
     column-gap: 10px;
@@ -151,6 +151,9 @@ footer {
 
 body {
     background-image: url(/img/red\ dust.jpg);
+    background-size: cover;
+    background-position: center;
+    background-size: 105%;
 
 }
 
@@ -183,7 +186,9 @@ section {
 
 
 }
-
+.noodletext {
+    text-align: left;
+}
 .card {
    background-color: #D5C4A1;
     border: #D5C4A1 solid;
@@ -226,8 +231,6 @@ section {
     display: block;
     text-align: center;
     margin: 20px 20px;
-  
-   
 }
 
 
@@ -236,8 +239,6 @@ box-shadow: 0 0 3rem rgba(242, 3, 3, 0.85);
 transform: scale(1.02);
 margin: 0px 26px;
 }
-
-
 
 .card-2:hover{
 box-shadow: 0 0 3rem rgba(43, 3, 242, 0.85);
@@ -255,4 +256,72 @@ margin: 0px 26px;
     box-shadow: 0 0 4rem rgb(106, 255, 0);
     transform: scale(1.02);
     margin: 0px 26px;
+}
+
+#wrapper3 {
+    display: grid;
+    height: 100vh;
+     width: 185vh;
+    grid-template-columns: 10% 60% 30%;
+    grid-template-rows: 10% 80% 20% ;
+    row-gap: 10px;
+    column-gap: 10px;
+    grid-template-areas:
+        'header header header'
+        'nav section2 section2'
+        'logo footer footer';
+}
+
+
+section#länder{
+    /*background-color: #D5C4A1;*/
+    grid-area: section2;
+    padding: 10px 10px;
+    justify-content: center;
+
+}
+
+
+
+.land{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+.cards {
+   background-color: #D5C4A1;
+    border: #D5C4A1 solid;
+    border-width: 5px;
+    width: 570px;
+    margin: 15px;
+    border-radius: 5px;
+    text-align: center;
+    transition: all 180ms ease;
+}
+
+.cards-1:hover{
+box-shadow: 0 0 3rem rgba(242, 3, 3, 0.85);
+transform: scale(1.02);
+
+}
+
+.cards-2:hover{
+box-shadow: 0 0 3rem rgba(43, 3, 242, 0.85);
+transform: scale(1.02);
+
+}
+
+.card-images {
+    height: 300px;
+    margin-bottom: 15px;
+    background-size:cover;
+    border-radius: 5px 5px 0 0;
+}
+
+.map {
+    background-image: url(/img/map.png);
+}
+
+.noodle-1 {
+    background-image: url(/img/spicy.jpeg)
 }
